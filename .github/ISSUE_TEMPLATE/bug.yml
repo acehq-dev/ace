@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in ace doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open …
+        2. Click …
+  - type: input
+    id: version
+    attributes:
+      label: ace version
+      description: Settings → About, or `ace --version`.
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      multiple: true
+      options: [macOS, Windows, Linux, iPhone, Web]
+    validations:
+      required: true
+  - type: input
+    id: agents
+    attributes:
+      label: Agent CLIs involved
+      placeholder: Claude Code 2.x, Codex 0.x …
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or `ace triage` output
+      description: Remove tokens, keys, email addresses and paths you don't want public.
+      render: text
